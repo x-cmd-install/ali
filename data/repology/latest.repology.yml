@@ -1,14 +1,12 @@
-- repo: alpine_3_17
-  subrepo: community
+- repo: nix_stable_25_05
   srcname: ali
-  binname: ali
   visiblename: ali
   version: 0.7.5
-  origversion: 0.7.5-r13
+  origversion: null
   status: outdated
   summary: Generate HTTP load and plot the results in real-time
   maintainers:
-    - marvin@xsteadfastx.org
+    - farcaller@gmail.com
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -275,17 +273,6 @@
   licenses:
     - MIT
 - repo: nix_stable_24_11
-  srcname: ali
-  visiblename: ali
-  version: 0.7.5
-  origversion: null
-  status: outdated
-  summary: Generate HTTP load and plot the results in real-time
-  maintainers:
-    - farcaller@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
   srcname: ali
   visiblename: ali
   version: 0.7.5
