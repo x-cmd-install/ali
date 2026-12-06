@@ -128,6 +128,32 @@
     - wanghao03@loongson.cn
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ali
+  binname: ali
+  visiblename: ali
+  version: 0.8.0
+  origversion: 0.8.0-r6
+  status: newest
+  summary: Generate HTTP load and plot the results in real-time
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ali
+  binname: ali-doc
+  visiblename: ali-doc
+  version: 0.8.0
+  origversion: 0.8.0-r6
+  status: newest
+  summary: Generate HTTP load and plot the results in real-time (documentation)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: ali
