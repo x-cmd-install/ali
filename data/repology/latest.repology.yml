@@ -1,3 +1,16 @@
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ali
+  binname: ali
+  visiblename: ali
+  version: 0.8.0
+  origversion: 0.8.0-r6
+  status: newest
+  summary: Generate HTTP load and plot the results in real-time
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: ali
@@ -131,19 +144,6 @@
 - repo: alpine_3_25
   subrepo: community
   srcname: ali
-  binname: ali
-  visiblename: ali
-  version: 0.8.0
-  origversion: 0.8.0-r6
-  status: newest
-  summary: Generate HTTP load and plot the results in real-time
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: ali
   binname: ali-doc
   visiblename: ali-doc
   version: 0.8.0
@@ -208,7 +208,7 @@
   binname: ali
   visiblename: benchmarks/ali
   version: 0.8.0
-  origversion: 0.8.0_14
+  origversion: 0.8.0_15
   status: newest
   summary: Load testing tool aimed to perform real-time analysis
   maintainers:
