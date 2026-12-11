@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,938 · **Forks**: 152 · **Open issues**: 68 · **Contributors**: 16
+- **Stars**: 3,937 · **Forks**: 152 · **Open issues**: 68 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 1 | 4 | 0 | 0 | 0 | 6 |
-| last720d | 2024-12-20 | 1 | 4 | 0 | 0 | 0 | 6 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 1 | 4 | 0 | 0 | 0 | 6 |
+| last720d | 2024-12-21 | 1 | 4 | 0 | 0 | 0 | 6 |
 
 ## Release assets
 
@@ -106,17 +106,6 @@ Lowest-scoring checks:
 | [ali_0.8.0_windows_amd64.tar.gz](https://github.com/nakabonne/ali/releases/download/v0.8.0/ali_0.8.0_windows_amd64.tar.gz) | 3.2 MiB | `native/win/x64` |
 | [checksums.txt](https://github.com/nakabonne/ali/releases/download/v0.8.0/checksums.txt) | 3.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **30** distros on [repology.org](https://repology.org/project/ali). **16** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.8.0` | ✅ latest |
-| Homebrew | `0.8.0` | ✅ latest |
-| Nix unstable | `0.8.0` | ✅ latest |
-| Alpine edge | `0.8.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ali lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ali` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +115,4 @@ Install metadata for ali lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:01:42Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:43:34Z._
